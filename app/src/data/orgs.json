@@ -904,7 +904,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "20 S IDAHO ST",
+    "address": null,
     "website": "https://www.emeraldcitypetrescue.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1758,7 +1758,7 @@
     "city": "Tukwila",
     "county": "King",
     "state": "WA",
-    "address": "6720 FORT DENT WAY STE 110",
+    "address": null,
     "website": "https://www.msc.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2822,7 +2822,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "7511 GREENWOOD AVE NORTH UNIT 4203",
+    "address": null,
     "website": "https://splash.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -3018,7 +3018,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1201 E UNION ST",
+    "address": null,
     "website": "https://www.seattleacademy.org",
     "volunteerUrl": null,
     "source": "propublica"
