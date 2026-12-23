@@ -8,7 +8,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "600 1ST AVE",
+    "address": "600 1ST AVE SUITE 200C",
     "website": "https://350seattle.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -22,7 +22,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1200 12TH S AVE STE 1101",
+    "address": "1200 12TH AVE S STE 1101",
     "website": "https://www.501commons.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -92,7 +92,7 @@
     "city": "Bellevue",
     "county": "King",
     "state": "WA",
-    "address": "1 100TH AVE NE STE 200",
+    "address": "PO BOX 245",
     "website": "https://www.theapexfoundation.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -204,7 +204,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "11 W ALOHA ST",
+    "address": "11 WEST ALOHA STREET",
     "website": "https://bayviewseattle.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -234,20 +234,6 @@
     "state": "WA",
     "address": "1201 9TH AVE",
     "website": "https://www.benaroyaresearch.org/",
-    "volunteerUrl": null,
-    "source": "propublica"
-  },
-  {
-    "id": "pp-201055264",
-    "name": "Bering Sea Fisheries Research Foundation",
-    "mission": null,
-    "causeBundle": "Animals",
-    "nteeCode": "D05",
-    "city": "Bothell",
-    "county": "King",
-    "state": "WA",
-    "address": "23929 22ND DR SE",
-    "website": "https://bsfrf.org/",
     "volunteerUrl": null,
     "source": "propublica"
   },
@@ -400,7 +386,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "3213 W WHEELER ST SUITE 1014",
+    "address": "3213 W WHEELER ST PMB 1014",
     "website": "https://www.buildingtransparency.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -456,7 +442,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "2001 8TH AVE STE 2700",
+    "address": "800 FIFTH AVENUE SUITE 4000",
     "website": "https://www.casey.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -736,7 +722,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "506 2ND AVE STE 730",
+    "address": "1359 DUANE ST",
     "website": "https://www.craft3.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -764,7 +750,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1200 5TH AVE STE 1600",
+    "address": "1301 5TH AVE STE 1600",
     "website": "https://giuliani.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -778,7 +764,7 @@
     "city": "Mercer Island",
     "county": "King",
     "state": "WA",
-    "address": "3040 78TH AVENUE SE1042",
+    "address": "3040 78TH AVE SE UNIT 1042",
     "website": "https://www.bezosacademy.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1016,7 +1002,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "117 E LOUISA ST 376",
+    "address": "117 E LOUISA STE 376",
     "website": "https://feelgoodaction.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1170,7 +1156,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "500 5TH AVE N",
+    "address": "PO BOX 23350",
     "website": "https://www.gatesfoundation.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1274,20 +1260,6 @@
     "source": "propublica"
   },
   {
-    "id": "pp-383730146",
-    "name": "Harnish Foundation",
-    "mission": null,
-    "causeBundle": "Other",
-    "nteeCode": "T20",
-    "city": "Tukwila",
-    "county": "King",
-    "state": "WA",
-    "address": "17035 W VALLEY HWY",
-    "website": "https://www.harnishfoundation.org/",
-    "volunteerUrl": null,
-    "source": "propublica"
-  },
-  {
     "id": "pp-853205384",
     "name": "Healthierhere",
     "mission": null,
@@ -1366,7 +1338,7 @@
     "city": "Woodinville",
     "county": "King",
     "state": "WA",
-    "address": "13132 NE 177TH PL",
+    "address": "PO BOX 2293",
     "website": "https://www.homewardpet.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1464,7 +1436,7 @@
     "city": "Redmond",
     "county": "King",
     "state": "WA",
-    "address": "16305 NE 87TH ST STE 112",
+    "address": "PO BOX 404",
     "website": "https://iacswa.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1492,7 +1464,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "401 TERRY AVE N",
+    "address": "1801 LIND AVE SW ATTN TAX DEPT",
     "website": "https://isbscience.org/",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1548,7 +1520,7 @@
     "city": "Renton",
     "county": "King",
     "state": "WA",
-    "address": "1300 SW 27TH ST",
+    "address": "C/O KP TAX ONE KAISER PLZ FL 26L",
     "website": "https://healthy.kaiserpermanente.org/washington",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1562,7 +1534,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "PO BOX 447",
+    "address": "555 110TH AVE NE STE 700",
     "website": "https://www.k-b-f.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1590,7 +1562,7 @@
     "city": "Bellevue",
     "county": "King",
     "state": "WA",
-    "address": "1116 108TH NE AVE",
+    "address": "1116 108TH AVE NE",
     "website": "https://kidsquestmuseum.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1646,7 +1618,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "6011 CALIFORNIA AVE SW STE 100A",
+    "address": "8401 MAYLAND DRIVE 7994",
     "website": "https://leadingharvest.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1660,7 +1632,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "500 UNION ST",
+    "address": "500 UNION ST STE 1025",
     "website": "https://legalfoundation.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1716,7 +1688,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "6720 E GREEN LAKE WAY N",
+    "address": "6720 EAST GREEN LAKE WAY NORTH",
     "website": "https://hearthstone.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1800,7 +1772,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "7400 SAND POINT WAY NE SUITE 202",
+    "address": "7400 SAND POINT WAY NE STE 202N",
     "website": "https://midsoundfisheries.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -1982,7 +1954,7 @@
     "city": "Bothell",
     "county": "King",
     "state": "WA",
-    "address": "11724 NE 195TH ST STE 300",
+    "address": "1141 HARBOR BAY PKWY STE 100",
     "website": "https://www.oetraining.com",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2052,7 +2024,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "200 2ND AVENUE NORTH",
+    "address": "200 SUE BIRD CT N",
     "website": "https://www.pacificsciencecenter.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2066,7 +2038,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1200 12TH AVE S",
+    "address": "1801 LIND AVE SW ATTN TAX DEPT",
     "website": "https://www.pacificmedicalcenters.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2240,20 +2212,6 @@
     "source": "propublica"
   },
   {
-    "id": "pp-910593488",
-    "name": "Provail",
-    "mission": null,
-    "causeBundle": "Health",
-    "nteeCode": "G200",
-    "city": "Seattle",
-    "county": "King",
-    "state": "WA",
-    "address": "12550 AURORA AVE N",
-    "website": "https://provail.org",
-    "volunteerUrl": null,
-    "source": "propublica"
-  },
-  {
     "id": "pp-510216586",
     "name": "Providence Health & Services Washington",
     "mission": null,
@@ -2290,7 +2248,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "110 PREFONTAINE PL S502",
+    "address": "110 PREFONTAINE PL S STE 502",
     "website": "https://wearepda.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2388,7 +2346,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1904 3RD AVE STE 825",
+    "address": "423 2ND AVENUE EXT S 402",
     "website": "https://satterberg.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2444,7 +2402,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "1483 ALASKAN WAY PIER 59",
+    "address": "1483 ALASKAN WAY",
     "website": "https://www.seattleaquarium.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2626,7 +2584,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "2101 E YESLER WAY",
+    "address": "500 19TH AVE E",
     "website": "https://seattleroots.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2861,10 +2819,10 @@
     "mission": null,
     "causeBundle": "Health",
     "nteeCode": "E22",
-    "city": "Seattle",
+    "city": "Renton",
     "county": "King",
     "state": "WA",
-    "address": "PO BOX 389672",
+    "address": "1801 LIND AVE SW ATTN TAX DEPT",
     "website": "https://www.swedish.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -2878,7 +2836,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "747 BROADWAY",
+    "address": "1801 LIND AVE SW ATTN TAX DEPT",
     "website": "https://www.swedish.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -3048,20 +3006,6 @@
     "state": "WA",
     "address": "909 4TH AVE",
     "website": "https://www.seattleymca.org",
-    "volunteerUrl": null,
-    "source": "propublica"
-  },
-  {
-    "id": "pp-910882971",
-    "name": "Therapeutic Health Services",
-    "mission": null,
-    "causeBundle": "Health",
-    "nteeCode": "F22",
-    "city": "Seattle",
-    "county": "King",
-    "state": "WA",
-    "address": "1116 SUMMIT AVE",
-    "website": "https://ths-wa.org",
     "volunteerUrl": null,
     "source": "propublica"
   },
@@ -3312,7 +3256,7 @@
     "city": "Seattle",
     "county": "King",
     "state": "WA",
-    "address": "450 ALASKAN WAY S STE 200",
+    "address": "2501 W WASHINGTON BLVD",
     "website": "https://pccfarmlandtrust.org",
     "volunteerUrl": null,
     "source": "propublica"
@@ -3466,7 +3410,7 @@
     "city": "Everett",
     "county": "Snohomish",
     "state": "WA",
-    "address": "5316 114TH ST SE",
+    "address": "2500 NE 54TH ST",
     "website": "https://www.youthcare.org",
     "volunteerUrl": null,
     "source": "propublica"
